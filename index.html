@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amigo Secreto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="cabecalho">
+      <div class="icone" aria-hidden="true">🎁</div>
+      <h1>Amigo Secreto</h1>
+      <p class="subtitulo">Cada participante pode sortear apenas uma vez</p>
+    </header>
+
+    <section id="tela-inicial">
+      <form id="form-sorteio">
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input
+            type="text"
+            id="nome"
+            placeholder="Digite seu nome"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="campo" id="grupo-senha">
+          <label for="senha">Seu código pessoal</label>
+          <input
+            type="password"
+            id="senha"
+            placeholder="Digite o código que você recebeu"
+            autocomplete="off"
+          >
+        </div>
+
+        <p id="erro" class="erro oculto" role="alert"></p>
+
+        <button type="submit" id="btn-sortear" class="btn-principal">
+          Sortear meu amigo secreto
+        </button>
+      </form>
+
+      <div class="participantes-box">
+        <p class="participantes-titulo" id="status-sorteio">Carregando...</p>
+        <div id="lista-participantes" class="lista-chips"></div>
+      </div>
+    </section>
+
+    <section id="tela-resultado" class="oculto">
+      <span class="selo">✨ Você tirou:</span>
+      <div class="destaque-nome" id="amigo-nome"></div>
+
+      <p class="aviso-forte">
+        Tire um print ou anote agora! Depois de fechar ou atualizar a página,
+        não será possível ver esse nome novamente.
+      </p>
+
+      <button type="button" id="btn-voltar" class="btn-secundario">
+        Já anotei, fechar resultado
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
