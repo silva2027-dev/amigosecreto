@@ -8,7 +8,7 @@ const VALOR_MAX = 75;
 const MAX_PRESENTES = 3;
 
 // Se quiser mostrar a data da troca, preencha entre as aspas (ex: "8 de janeiro de 2027")
-const DATA_EVENTO = "";
+const DATA_EVENTO = "31/12/26";
 
 const participantes = [
   { nome: "Victor", senha: "1001" },
