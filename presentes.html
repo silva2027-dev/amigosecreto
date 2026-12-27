@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Presentes — Amigo Secreto</title>
+  <link rel="stylesheet" href="presentes.css">
+</head>
+<body>
+  <main class="pagina">
+    <section class="card cabecalho">
+      <div class="icone" aria-hidden="true">🎁</div>
+      <h1>Lista de Presentes</h1>
+      <p class="subtitulo">
+        Deixe até 3 sugestões para ajudar quem tirou você no amigo secreto
+      </p>
+
+      <div class="info-lista">
+        <div class="info-item oculto" id="linha-data">
+          <span aria-hidden="true">📅</span>
+          <span id="texto-data"></span>
+        </div>
+        <div class="info-item">
+          <span aria-hidden="true">💰</span>
+          <span id="texto-valor">Valor sugerido: R$ 45 a R$ 75</span>
+        </div>
+      </div>
+
+      <a href="index.html" class="btn-link-sorteio">
+        Ainda não sorteou? Ir para o sorteio →
+      </a>
+    </section>
+
+    <section class="card">
+      <div id="login-box">
+        <h2 class="secao-titulo">Minha lista de desejos</h2>
+        <p class="secao-subtitulo">
+          Entre com o mesmo nome e código que você usou no sorteio para adicionar ou editar suas 3 sugestões.
+        </p>
+
+        <form id="form-login">
+          <div class="campo">
+            <label for="login-nome">Seu nome</label>
+            <input
+              type="text"
+              id="login-nome"
+              placeholder="Digite seu nome"
+              autocomplete="off"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label for="login-senha">Seu código pessoal</label>
+            <input
+              type="password"
+              id="login-senha"
+              placeholder="Digite o código que você recebeu"
+              autocomplete="off"
+              required
+            >
+          </div>
+
+          <p id="login-erro" class="erro oculto" role="alert"></p>
+
+          <button type="submit" class="btn-principal">
+            Entrar na minha lista
+          </button>
+        </form>
+      </div>
+
+      <div id="minha-lista-box" class="oculto">
+        <div class="banner-lista">
+          <div class="banner-info">
+            <h2 id="banner-titulo">Minha lista</h2>
+            <p id="banner-contador" class="banner-contador">0 de 3 presentes</p>
+          </div>
+          <button type="button" id="btn-sair" class="btn-sair">
+            Trocar pessoa
+          </button>
+        </div>
+
+        <div id="meus-presentes" class="lista-presentes"></div>
+
+        <p id="aviso-limite" class="aviso-ok oculto">
+          Você já completou as 3 sugestões! Para mudar alguma, clique em Editar ou no ✕ acima.
+        </p>
+
+        <form id="form-presente" class="form-presente">
+          <h3 id="form-presente-titulo" class="form-presente-titulo">
+            Adicionar sugestão
+          </h3>
+
+          <div class="campo">
+            <label for="presente-nome">Nome do presente *</label>
+            <input
+              type="text"
+              id="presente-nome"
+              placeholder="Ex: Camisa polo, fone, chocolate..."
+              maxlength="80"
+              autocomplete="off"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label for="presente-detalhe">Detalhes (opcional)</label>
+            <input
+              type="text"
+              id="presente-detalhe"
+              placeholder="Ex: Tamanho M, cor preta, marca..."
+              maxlength="120"
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="campo">
+            <label for="presente-link">Link de referência (opcional)</label>
+            <input
+              type="text"
+              id="presente-link"
+              placeholder="Ex: https://shopee.com.br/..."
+              autocomplete="off"
+            >
+          </div>
+
+          <p id="presente-erro" class="erro oculto" role="alert"></p>
+
+          <div class="grupo-botoes">
+            <button type="submit" id="btn-salvar-presente" class="btn-principal">
+              Adicionar presente
+            </button>
+            <button type="button" id="btn-cancelar-edicao" class="btn-secundario oculto">
+              Cancelar edição
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="secao-topo">
+        <div>
+          <h2 class="secao-titulo">Listas da família</h2>
+          <p id="familia-contador" class="secao-subtitulo">Carregando...</p>
+        </div>
+        <button type="button" id="btn-atualizar" class="btn-mini">
+          ↻ Atualizar
+        </button>
+      </div>
+
+      <p id="familia-erro" class="erro oculto" role="alert"></p>
+      <div id="lista-familia" class="lista-familia"></div>
+    </section>
+  </main>
+
+  <script src="presentes.js"></script>
+</body>
+</html>

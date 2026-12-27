@@ -16,14 +16,14 @@ const participantes = [
   { nome: "Selma", senha: "4265"},
   { nome: "Edivaldo", senha: "8626"},
   { nome: "Jocely", senha: "3047"},
-  { nome: "Natália", senha: "8508"},
+  { nome: "Sheyla", senha: "1419"},
+  { nome: "Nete", senha: "6415"},
+  { nome: "Gustavo", senha: "1672"},
   { nome: "Glazi", senha: "9324"},
   { nome: "Petinha", senha: "1451"},
-  { nome: "Sheyla", senha: "1419"},
-  { nome: "Gustavo", senha: "1672"},
+  { nome: "Natália", senha: "8508"},
   { nome: "Clara", senha: "8013"},
-  { nome: "Cecília", senha: "1547"},
-  { nome: "Nete", senha: "6415"}
+  { nome: "Cecília", senha: "1547"}
 ];
 
 // ==========================================
