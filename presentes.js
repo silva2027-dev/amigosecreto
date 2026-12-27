@@ -3,7 +3,7 @@
 // ==========================================
 
 const FIREBASE_URL = "https://amigo-secreto-e336c-default-rtdb.firebaseio.com";
-const VALOR_MIN = 45;
+const VALOR_MIN = 40;
 const VALOR_MAX = 75;
 const MAX_PRESENTES = 3;
 
